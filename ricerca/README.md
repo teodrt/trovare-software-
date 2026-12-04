@@ -7,6 +7,8 @@ Nuovo filone di ricerca, **indipendente** dal progetto precedente. Non ne usa cl
 
 **Data della ricerca:** 4 ottobre 2026.
 
+Riassunto in linguaggio semplice: [00-riassunto.md](00-riassunto.md).
+
 ## Esito in breve
 
 > **Research funnel complete. I recommend moving these opportunities to Codex technical due diligence.**
